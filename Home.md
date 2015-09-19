@@ -8,3 +8,9 @@ All members should read the rules
 Check out our [preferred rules](rules)! 
 
 https://github.com/deadlyvipers
+
+test status:
+Test status
+[![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel)
+
+
